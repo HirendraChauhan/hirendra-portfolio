@@ -1136,7 +1136,7 @@ export default function Portfolio() {
                   ✉️ Send Email
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/hirendra-c-60a6a471/"
+                  href="https://www.linkedin.com/in/hirendrac/"
                   target="_blank"
                   rel="noopener noreferrer"
                   style={{

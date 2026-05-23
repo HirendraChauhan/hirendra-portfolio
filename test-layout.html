@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Test</title>
+    <style>
+        @keyframes float {
+          0% { transform: translateY(0px) rotate(0deg); }
+          50% { transform: translateY(-20px) rotate(180deg); }
+          100% { transform: translateY(0px) rotate(360deg); }
+        }
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+        body { font-family: system-ui, sans-serif; }
+    </style>
+</head>
+<body>
+    <!-- Test the exact same layout as the React component -->
+    <div style="background:linear-gradient(135deg, #667eea 0%, #764ba2 100%);min-height:100vh">
+        <!-- Navigation -->
+        <nav style="position:fixed;top:0;width:100%;background:rgba(255, 255, 255, 0.95);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid rgba(255, 255, 255, 0.2);z-index:1000;box-shadow:0 4px 20px rgba(0, 0, 0, 0.1)">
+            <div style="max-width:1280px;margin:0 auto;padding:0 24px">
+                <div style="display:flex;justify-content:space-between;align-items:center;height:64px">
+                    <div style="font-weight:600;color:#111827;font-size:18px">Hirendra Singh</div>
+                    <div style="display:flex;gap:32px">
+                        <a href="#expertise" style="color:#6b7280;text-decoration:none;font-weight:500;padding:8px 16px;border-radius:8px">Expertise</a>
+                        <a href="#experience" style="color:#6b7280;text-decoration:none;font-weight:500;padding:8px 16px;border-radius:8px">Experience</a>
+                        <a href="#projects" style="color:#6b7280;text-decoration:none;font-weight:500;padding:8px 16px;border-radius:8px">Projects</a>
+                        <a href="#contact" style="color:#6b7280;text-decoration:none;font-weight:500;padding:8px 16px;border-radius:8px">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section Test -->
+        <section style="padding-top:80px;padding-bottom:64px;position:relative;overflow:hidden">
+            <div style="position:absolute;inset:0;background-image:radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 2px, transparent 2px);background-size:100px 100px;animation:float 20s infinite linear"></div>
+
+            <div style="max-width:1280px;margin:0 auto;padding:0 24px;position:relative;z-index:10;text-align:center">
+                <h1 style="font-size:clamp(2rem, 5vw, 4rem);font-weight:700;color:white;margin-bottom:24px;line-height:1.1">
+                    Layout Test
+                </h1>
+                <p style="font-size:20px;color:rgba(255, 255, 255, 0.9);max-width:768px;margin:0 auto 32px;line-height:1.6">
+                    This tests the same layout structure as your portfolio to verify it displays correctly.
+                </p>
+            </div>
+        </section>
+
+        <!-- Grid Test Section -->
+        <section style="padding:64px 0">
+            <div style="max-width:1280px;margin:0 auto;padding:0 24px">
+                <div style="background:rgba(255, 255, 255, 0.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255, 255, 255, 0.2);border-radius:20px;box-shadow:0 20px 40px rgba(0, 0, 0, 0.1);padding:32px">
+                    <h2 style="font-size:36px;font-weight:700;color:#111827;margin-bottom:24px;text-align:center">Grid Layout Test</h2>
+
+                    <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));gap:24px">
+                        <div style="background:rgba(255, 255, 255, 0.9);border-radius:16px;padding:24px;text-align:center;box-shadow:0 8px 32px rgba(0, 0, 0, 0.1);border:1px solid rgba(255, 255, 255, 0.2)">
+                            <div style="font-size:40px;margin-bottom:16px">✅</div>
+                            <div style="font-size:32px;font-weight:700;color:#111827;margin-bottom:8px">Test 1</div>
+                            <div style="color:#6b7280;font-weight:500">Grid Item</div>
+                        </div>
+                        <div style="background:rgba(255, 255, 255, 0.9);border-radius:16px;padding:24px;text-align:center;box-shadow:0 8px 32px rgba(0, 0, 0, 0.1);border:1px solid rgba(255, 255, 255, 0.2)">
+                            <div style="font-size:40px;margin-bottom:16px">✅</div>
+                            <div style="font-size:32px;font-weight:700;color:#111827;margin-bottom:8px">Test 2</div>
+                            <div style="color:#6b7280;font-weight:500">Grid Item</div>
+                        </div>
+                        <div style="background:rgba(255, 255, 255, 0.9);border-radius:16px;padding:24px;text-align:center;box-shadow:0 8px 32px rgba(0, 0, 0, 0.1);border:1px solid rgba(255, 255, 255, 0.2)">
+                            <div style="font-size:40px;margin-bottom:16px">✅</div>
+                            <div style="font-size:32px;font-weight:700;color:#111827;margin-bottom:8px">Test 3</div>
+                            <div style="color:#6b7280;font-weight:500">Grid Item</div>
+                        </div>
+                        <div style="background:rgba(255, 255, 255, 0.9);border-radius:16px;padding:24px;text-align:center;box-shadow:0 8px 32px rgba(0, 0, 0, 0.1);border:1px solid rgba(255, 255, 255, 0.2)">
+                            <div style="font-size:40px;margin-bottom:16px">✅</div>
+                            <div style="font-size:32px;font-weight:700;color:#111827;margin-bottom:8px">Test 4</div>
+                            <div style="color:#6b7280;font-weight:500">Grid Item</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
